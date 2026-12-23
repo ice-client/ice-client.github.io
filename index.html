@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICE Client – Minecraft client for 1.21</title>
+<meta name="description" content="ICE Client is a free Minecraft launcher and Fabric client for 1.21.2 to 1.21.11. HUD, zoom, waypoints, themes and a winter title screen.">
+<meta name="theme-color" content="#05070c">
+<meta property="og:title" content="ICE Client">
+<meta property="og:description" content="A free Minecraft launcher and Fabric client for 1.21.2 to 1.21.11.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">Skip to content</a>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="light" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="34" height="34">ICE Client</a>
+  <nav id="links" aria-label="Main">
+    <a href="#features" data-t="n1">Features</a>
+    <a href="#look" data-t="n2">Screenshots</a>
+    <a href="#themes" data-t="n3">Themes</a>
+    <a href="#install" data-t="n4">Install</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <button class="ghost small lang" id="lang" aria-label="Zmień język na polski">PL</button>
+  <a class="ghost small discord" href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">Discord</a>
+  <a class="btn small" data-download data-t="dl" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.1/ICE.Client.Windows.zip">Download</a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+  <span class="progress" id="progress"></span>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <a class="pill" href="#only1214" data-t="pill"><b>New</b> Emotes and achievements on 1.21.4 →</a>
+  <h1>
+    <svg viewBox="78 130 403 150" role="img" aria-label="ICE"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" style="stop-color:var(--a)"/></linearGradient></defs>
+    <path fill="url(#g)" d="M78 130h44v150H78zM190 130h112v35h-93l-8 6v68l8 7h93v34H190l-34-26v-99zM334 130h147v35H380v23h83v35h-83v23h101v34H334z"/></svg>
+    <span>Minecraft Client</span></h1>
+  <p class="lead" data-t="lead">Its own launcher, a HUD you arrange yourself and a look you choose.</p>
+  <div class="cta">
+    <a class="btn" data-download href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.1/ICE.Client.Windows.zip">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.400v7.100H3zM11.700 4.200 21 3v8.500h-9.300zM3 12.700h7.500v7L3 18.600zM11.700 12.700H21V21l-9.300-1.200z"/></svg>
+      <span data-t="dlw">Download for Windows</span></a>
+    <a class="ghost" href="#features" data-t="explore">Explore features</a>
+  </div>
+  <p class="fine" data-t="fine">Minecraft 1.21.2 – 1.21.11 · Free download · Java included</p>
+  <div class="stage" id="stage"><img src="img/launcher.png" width="1400" height="886" alt="The ICE launcher with a player in a navy ICE hoodie and a big Play button"></div>
+</section>
+
+<section class="band" id="features">
+  <div class="head"><h2 data-t="f1">Everything on screen.<br><em>Exactly where you want it.</em></h2>
+  <p data-t="f2">Every module has its own switch and settings. Turn on two of them or thirty.</p></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="band" id="look">
+  <div class="head"><h2 data-t="l1">See it<br><em>before you install it.</em></h2></div>
+  <div class="tabs" id="tabs" role="group" aria-label="Screenshots">
+    <button data-s="menu" aria-pressed="true" data-t="t1">Modules</button><button data-s="appearance" aria-pressed="false" data-t="t2">Appearance</button><button data-s="title-screen" aria-pressed="false" data-t="t3">Title screen</button>
+  </div>
+  <div class="frame lit"><img id="scene" src="img/menu.jpg" width="1400" height="788" alt="" loading="lazy"></div>
+  <p class="cap" id="cap" aria-live="polite"></p>
+</section>
+
+<section class="band" id="themes">
+  <div class="split">
+    <div><h2 data-t="th1">Pick a theme.<br><em>This page follows.</em></h2>
+      <p data-t="th2">These are the client's real colors. A theme changes the menu, the HUD and the notifications together, and you can also set your own.</p>
+      <div class="swatches" id="swatches" role="group" aria-label="Themes"></div>
+      <p class="fine" id="tnote"></p></div>
+    <div class="hud lit">
+      <span><b>FPS</b> 144</span><span><b>XYZ</b> 128 71 -342</span><span><b>Facing</b> South (+Z)</span><span><b>Biome</b> Snowy Taiga</span>
+      <div class="toast"><i></i><div><strong>Fullbright</strong><small>Enabled</small></div></div>
+      <small class="sample" data-t="sample">Example values</small>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="only1214">
+  <div class="head"><h2 data-t="o1">More to play with<br><em>on 1.21.4.</em></h2>
+  <p data-t="o2">1.21.4 is the main version, so new things land there first.</p></div>
+  <div class="duo">
+    <figure class="lit"><img src="img/emotes.jpg" width="1080" height="720" loading="lazy" alt="Emote wheel with eight emotes around a player doing a dab"><figcaption data-t="o3"><h3>Eight emotes on one key</h3>Hold V, point, let go. Wave, dance, dab, clap, sit and three more.</figcaption></figure>
+    <figure class="lit"><img src="img/cape.jpg" width="900" height="600" loading="lazy" alt="Player from behind with an ICE cape and wings of light"><figcaption data-t="o4"><h3>Capes and cosmetics</h3>An ICE cape, a halo, wings of light and sparkles. They work on every version, and only you see them.</figcaption></figure>
+  </div>
+  <ul class="facts">
+    <li data-t="o5"><strong>14 achievements</strong>with badges to collect while you play</li>
+    <li data-t="o6"><strong>Session card</strong>with playtime, kills and best combo, saved as an image</li>
+    <li data-t="o7"><strong>Reward codes</strong>that unlock the Gold and Prism looks</li>
+  </ul>
+</section>
+
+<section class="band" id="skin">
+  <div class="split">
+    <div class="viewer" id="viewer" role="img" aria-label="3D player in the ICE skin"><div class="body" id="body"></div></div>
+    <div><h2 data-t="s1">Wear the<br><em>ICE skin.</em></h2>
+      <p data-t="s2">Drag the player to turn it around. If you like it, save the file and add it in the Minecraft launcher under Skins, with the Wide model.</p>
+      <div class="cta left"><a class="ghost" href="img/ice-skin.png" download="ICE_skin.png" data-t="s3">Save the skin</a></div></div>
+  </div>
+</section>
+
+<section class="band" id="install">
+  <div class="split top">
+    <div>
+      <h2 data-t="i1">From download<br><em>to your world.</em></h2>
+      <ol class="steps">
+        <li data-t="i2"><h3>Download and extract</h3><p>Right-click <code>ICE.Client.Windows.zip</code> and choose Extract All.</p></li>
+        <li data-t="i3"><h3>Get Fabric for your version</h3><p>Install <a href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">Fabric Loader</a>, then put <a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener">Fabric API</a> in your mods folder. The launcher shows whether it can find both.</p></li>
+        <li data-t="i4"><h3>Run ICE Client.exe</h3><p>Pick your Minecraft version and press Play. ICE goes into your mods folder and the Minecraft launcher opens. Choose the Fabric profile there.</p></li>
+        <li data-t="i5"><h3>Unlock it with your key</h3><p>In the game, press G to open the ICE menu. Modules stay locked until you enter a key in the Account tab. You get one on <a href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">our Discord</a> after verification.</p></li>
+      </ol>
+    </div>
+    <aside class="card lit" id="download">
+      <img src="img/icon.png" alt="" width="72" height="72">
+      <h3>ICE Client 5.1</h3>
+      <p>Windows, 156 MB</p>
+      <a class="btn" data-download data-t="dlw" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.1/ICE.Client.Windows.zip">Download for Windows</a>
+      <a class="ghost" href="https://github.com/dropmc94-spec/ICE-Client/releases/latest" target="_blank" rel="noopener" data-t="rel">All releases on GitHub</a>
+      <h4 data-t="need">You need</h4>
+      <ul data-t="needs"><li>Minecraft: Java Edition</li><li>Fabric Loader and Fabric API</li><li>A key from Discord</li></ul>
+      <h4 data-t="works">Works with</h4>
+      <div class="vers" id="vers"></div>
+    </aside>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="head"><h2 data-t="q0">Questions</h2></div>
+  <div class="faq">
+    <details open><summary data-t="q1">Windows says it protected my PC. Why?</summary><p data-t="a1">The app isn't code-signed yet, so Windows doesn't know it. If you downloaded it from this page, click More info, then Run anyway. You can also compare the file with this SHA-256:</p>
+      <div class="sha"><code id="hash">4cf83ce49293c23bfdd7ed1a635f33595e0e1da348b1cf45663fc8cd6808c394</code><button class="ghost small" id="copy" data-t="copy">Copy</button></div></details>
+    <details><summary data-t="q2">Is it free?</summary><p data-t="a2">The download is free. You also need a key, which you get on Discord after verification.</p></details>
+    <details><summary data-t="q3">Do I need Java?</summary><p data-t="a3">No separate install. The launcher brings its own, and the Minecraft launcher brings one for the game.</p></details>
+    <details><summary data-t="q4">Do I sign in to Minecraft here?</summary><p data-t="a4">You sign in through the official Minecraft launcher, as usual. ICE will never ask for your password.</p></details>
+    <details><summary data-t="q5">Can I use it on servers?</summary><p data-t="a5">Every server has its own rules about mods, so read them first. Some modules can break those rules, and the client warns you about several of them. Others only work in your own worlds.</p></details>
+    <details><summary data-t="q6">How much FPS will I gain?</summary><p data-t="a6">It depends on your PC. FPS Boost lowers view distance, particles and other video settings in four levels, and puts your old settings back when you turn it off.</p></details>
+    <details><summary data-t="q7">How do I remove it?</summary><p data-t="a7">Use Uninstall in the launcher's License tab. It lists the files before deleting them. Then delete the ICE Client folder.</p></details>
+  </div>
+</section>
+
+<section class="end">
+  <h2 data-t="e1">Stay frosty.</h2>
+  <div class="cta"><a class="btn" data-download data-t="dlw" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.1/ICE.Client.Windows.zip">Download for Windows</a>
+  <a class="ghost" href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener" data-t="join">Join the Discord</a></div>
+</section>
+</main>
+
+<footer>
+  <span class="brand"><img src="img/icon.png" alt="" width="28" height="28"><span data-t="by">ICE Client by ICE_MATTEO</span></span>
+  <nav aria-label="Links"><a href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">Discord</a><a href="https://www.tiktok.com/@ice_mateo" target="_blank" rel="noopener">TikTok</a><a href="https://github.com/dropmc94-spec/ICE-Client" target="_blank" rel="noopener">GitHub</a><button id="motion"></button></nav>
+  <p data-t="legal">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+</footer>
+
+<a class="up" id="up" href="#top" aria-label="Back to top">↑</a>
+<div class="note" id="note" role="status"></div>
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

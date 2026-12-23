@@ -1,0 +1,72 @@
+// Polish texts. English lives in index.html and in the "en" lists below.
+const PL = {
+  skip: 'Przejdź do treści', n1: 'Funkcje', n2: 'Zrzuty', n3: 'Motywy', n4: 'Instalacja', dl: 'Pobierz', dlw: 'Pobierz na Windows',
+  pill: '<b>Nowość</b> Emotki i osiągnięcia na 1.21.4 →',
+  lead: 'Własny launcher, HUD, który układasz po swojemu, i wygląd, jaki sobie wybierzesz.',
+  explore: 'Zobacz funkcje', fine: 'Minecraft 1.21.2 – 1.21.11 · Pobieranie za darmo · Java w zestawie',
+  f1: 'Wszystko na ekranie.<br><em>Dokładnie tam, gdzie chcesz.</em>',
+  f2: 'Każdy moduł ma swój przełącznik i ustawienia. Włącz dwa albo trzydzieści.',
+  l1: 'Zobacz go,<br><em>zanim zainstalujesz.</em>', t1: 'Moduły', t2: 'Wygląd', t3: 'Ekran tytułowy',
+  th1: 'Wybierz motyw.<br><em>Strona zmieni się z nim.</em>',
+  th2: 'To prawdziwe kolory z klienta. Motyw zmienia naraz menu, HUD i powiadomienia. Możesz też ustawić własne kolory.',
+  sample: 'Przykładowe wartości',
+  o1: 'Jeszcze więcej<br><em>na 1.21.4.</em>', o2: '1.21.4 to główna wersja, więc nowości trafiają tam najpierw.',
+  o3: '<h3>Osiem emotek pod jednym klawiszem</h3>Przytrzymaj V, wskaż i puść. Machanie, taniec, dab, brawa, siad i trzy kolejne. Klient działa po polsku i po angielsku.',
+  o4: '<h3>Peleryny i ozdoby</h3>Peleryna ICE, aureola, skrzydła ze światła i iskry. Działają na każdej wersji i widzisz je tylko Ty.',
+  o5: '<strong>14 osiągnięć</strong>z odznakami do zdobycia w trakcie gry', o6: '<strong>Karta sesji</strong>z czasem gry, zabójstwami i najlepszym combo, zapisana jako obrazek',
+  o7: '<strong>Kody z nagrodami</strong>które odblokowują wygląd Gold i Prism',
+  s1: 'Załóż<br><em>skin ICE.</em>',
+  s2: 'Przeciągnij postać, żeby ją obrócić. Jeśli Ci się podoba, zapisz plik i dodaj go w launcherze Minecrafta w zakładce Skórki, z modelem szerokim.',
+  s3: 'Zapisz skin',
+  i1: 'Od pobrania<br><em>do Twojego świata.</em>',
+  i2: '<h3>Pobierz i wypakuj</h3><p>Kliknij <code>ICE.Client.Windows.zip</code> prawym przyciskiem i wybierz Wyodrębnij wszystkie.</p>',
+  i3: '<h3>Zainstaluj Fabric dla swojej wersji</h3><p>Zainstaluj <a href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">Fabric Loader</a>, a <a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener">Fabric API</a> wrzuć do folderu mods. Launcher pokaże, czy widzi oba.</p>',
+  i4: '<h3>Uruchom ICE Client.exe</h3><p>Wybierz wersję Minecrafta i naciśnij Play. ICE trafi do folderu mods i otworzy się launcher Minecrafta. Wybierz w nim profil Fabric.</p>',
+  i5: '<h3>Odblokuj kluczem</h3><p>W grze naciśnij G, żeby otworzyć menu ICE. Moduły są zablokowane, dopóki nie wpiszesz klucza w zakładce Konto. Dostaniesz go na <a href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">naszym Discordzie</a> po weryfikacji.</p>',
+  rel: 'Wszystkie wersje na GitHubie', need: 'Potrzebujesz', needs: '<li>Minecraft: Java Edition</li><li>Fabric Loader i Fabric API</li><li>Klucz z Discorda</li>', works: 'Działa z',
+  q0: 'Pytania',
+  q1: 'Windows pisze, że ochronił mój komputer. Dlaczego?', a1: 'Aplikacja nie ma jeszcze podpisu cyfrowego, więc Windows jej nie zna. Jeśli plik pochodzi z tej strony, kliknij Więcej informacji, a potem Uruchom mimo to. Możesz też porównać plik z tą sumą SHA-256:',
+  copy: 'Kopiuj',
+  q2: 'Czy to jest za darmo?', a2: 'Pobieranie jest darmowe. Potrzebujesz jeszcze klucza, który dostaniesz na Discordzie po weryfikacji.',
+  q3: 'Czy potrzebuję Javy?', a3: 'Nie musisz jej instalować. Launcher ma własną, a grę obsłuży ta z launchera Minecrafta.',
+  q4: 'Czy loguję się tu do Minecrafta?', a4: 'Logujesz się jak zwykle w oficjalnym launcherze Minecrafta. ICE nigdy nie poprosi o Twoje hasło.',
+  q5: 'Czy mogę grać z nim na serwerach?', a5: 'Każdy serwer ma własne zasady dotyczące modów, więc najpierw je przeczytaj. Niektóre moduły mogą je łamać i przy kilku z nich klient Cię ostrzeże. Inne działają tylko w Twoich własnych światach.',
+  q6: 'Ile FPS zyskam?', a6: 'To zależy od komputera. FPS Boost zmniejsza zasięg widzenia, cząsteczki i inne ustawienia obrazu na czterech poziomach, a po wyłączeniu przywraca poprzednie.',
+  q7: 'Jak go usunąć?', a7: 'Użyj przycisku Uninstall w zakładce License w launcherze. Przed usunięciem pokaże listę plików. Potem usuń folder ICE Client.',
+  e1: 'Stay frosty.', join: 'Wejdź na Discorda', by: 'ICE Client, autor: ICE_MATTEO',
+  legal: 'To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft i nie jest z nimi powiązany.'
+};
+const UI = {
+  en: {
+    features: [
+      ['A HUD you arrange', 'FPS, coordinates, ping, armor, potion effects, CPS and more. Drag each one where you like.'],
+      ['FPS Boost', 'Four levels, from Balanced to Potato. Your old video settings come back when you turn it off.'],
+      ['Zoom and freelook', 'Hold C to zoom in. Hold Left Alt to look around without turning your character.'],
+      ['Waypoints', 'Press B to save where you stand. The name and distance float above the spot.'],
+      ['ICE Shaders and skies', 'Sunlight, waving leaves, water, fog and Aura Sky. You can even use your own picture as the sky.'],
+      ['Spotify player', 'A mini player on your screen that moves to the beat. Open chat to click it.'],
+      ['Hit and kill effects', 'Ice shards, star bursts, trails and floating damage numbers.'],
+      ['Your own crosshair', 'Draw it in the crosshair editor, then pick a color.'],
+      ['Profiles', 'Save your setup, switch between setups, or load a config from a friend.']],
+    caps: { 'menu': 'Press G in the game. Search for a module or click its card to turn it on.', 'appearance': 'Themes, glass, blur and animation speed are all adjustable.', 'title-screen': 'The winter title screen has a day, dusk and night version, and your own character stands in it.' },
+    where: ['On every supported version.', 'On 1.21.4.', 'On 1.21.4, unlocked with a reward code.'],
+    started: '<strong>Your download is starting</strong>Next: extract the ZIP and get Fabric. <a href="#install">See the steps</a>', copied: 'Copied', motion: ['Turn animations on', 'Turn animations off'],
+    quiet: '<strong>Animations are off</strong>Your system asks pages to stay still. <button id="motionon">Turn them on here</button>'
+  },
+  pl: {
+    features: [
+      ['HUD po Twojemu', 'FPS, koordynaty, ping, zbroja, efekty mikstur, CPS i więcej. Każdy element przeciągniesz, gdzie chcesz.'],
+      ['FPS Boost', 'Cztery poziomy, od Balanced do Potato. Po wyłączeniu wracają Twoje poprzednie ustawienia obrazu.'],
+      ['Zoom i freelook', 'Przytrzymaj C, żeby przybliżyć. Przytrzymaj lewy Alt, żeby się rozejrzeć bez obracania postaci.'],
+      ['Waypointy', 'Naciśnij B, żeby zapisać miejsce, w którym stoisz. Nad nim zobaczysz nazwę i odległość.'],
+      ['ICE Shaders i niebo', 'Światło słońca, falujące liście, woda, mgła i Aura Sky. Jako niebo ustawisz nawet własny obrazek.'],
+      ['Odtwarzacz Spotify', 'Mały odtwarzacz na ekranie, który rusza się w rytm muzyki. Otwórz czat, żeby w niego kliknąć.'],
+      ['Efekty trafień i zabójstw', 'Odłamki lodu, wybuchy gwiazd, smugi i liczby obrażeń nad celem.'],
+      ['Własny celownik', 'Narysuj go w edytorze celownika i wybierz kolor.'],
+      ['Profile', 'Zapisz ustawienia, przełączaj się między zestawami albo wczytaj konfigurację od znajomego.']],
+    caps: { 'menu': 'W grze naciśnij G. Wyszukaj moduł albo kliknij jego kartę, żeby go włączyć.', 'appearance': 'Zmienisz tu motyw, przezroczystość, rozmycie i szybkość animacji.', 'title-screen': 'Zimowy ekran tytułowy ma wersję dzienną, o zmierzchu i nocną, a stoi na nim Twoja postać.' },
+    where: ['Na każdej obsługiwanej wersji.', 'Na 1.21.4.', 'Na 1.21.4, odblokowywany kodem z nagrodą.'],
+    started: '<strong>Pobieranie się zaczyna</strong>Teraz wypakuj ZIP i zainstaluj Fabric. <a href="#install">Zobacz kroki</a>', copied: 'Skopiowano', motion: ['Włącz animacje', 'Wyłącz animacje'],
+    quiet: '<strong>Animacje są wyłączone</strong>Twój system prosi strony, żeby się nie ruszały. <button id="motionon">Włącz je tutaj</button>'
+  }
+};
