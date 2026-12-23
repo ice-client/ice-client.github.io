@@ -33,7 +33,7 @@ const PL = {
   q5: 'Czy mogę grać z nim na serwerach?', a5: 'Każdy serwer ma własne zasady dotyczące modów, więc najpierw je przeczytaj. Niektóre moduły mogą je łamać i przy kilku z nich klient Cię ostrzeże. Inne działają tylko w Twoich własnych światach.',
   q6: 'Ile FPS zyskam?', a6: 'To zależy od komputera. FPS Boost zmniejsza zasięg widzenia, cząsteczki i inne ustawienia obrazu na czterech poziomach, a po wyłączeniu przywraca poprzednie.',
   q7: 'Jak go usunąć?', a7: 'Użyj przycisku Uninstall w zakładce License w launcherze. Przed usunięciem pokaże listę plików. Potem usuń folder ICE Client.',
-  e1: 'Stay frosty.', join: 'Wejdź na Discorda', by: 'ICE Client, autor: ICE_MATTEO',
+  e1: 'Stay frosty.', join: 'Wejdź na Discorda', tw: 'Oglądaj na Twitchu', by: 'ICE Client, autor: ICE_MATTEO',
   legal: 'To nie jest oficjalny produkt Minecraft. Nie jest zatwierdzony przez Mojang ani Microsoft i nie jest z nimi powiązany.'
 };
 const UI = {
