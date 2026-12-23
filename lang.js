@@ -20,10 +20,10 @@ const PL = {
   s3: 'Zapisz skin',
   i1: 'Od pobrania<br><em>do Twojego świata.</em>',
   i2: '<h3>Pobierz i wypakuj</h3><p>Kliknij <code>ICE.Client.Windows.zip</code> prawym przyciskiem i wybierz Wyodrębnij wszystkie.</p>',
-  i3: '<h3>Zainstaluj Fabric dla swojej wersji</h3><p>Zainstaluj <a href="https://fabricmc.net/use/installer/" target="_blank" rel="noopener">Fabric Loader</a>, a <a href="https://modrinth.com/mod/fabric-api" target="_blank" rel="noopener">Fabric API</a> wrzuć do folderu mods. Launcher pokaże, czy widzi oba.</p>',
-  i4: '<h3>Uruchom ICE Client.exe</h3><p>Wybierz wersję Minecrafta i naciśnij Play. ICE trafi do folderu mods i otworzy się launcher Minecrafta. Wybierz w nim profil Fabric.</p>',
-  i5: '<h3>Odblokuj kluczem</h3><p>W grze naciśnij G, żeby otworzyć menu ICE. Moduły są zablokowane, dopóki nie wpiszesz klucza w zakładce Konto. Dostaniesz go na <a href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">naszym Discordzie</a>: zweryfikuj się i otwórz ticket Activation key.</p>',
-  rel: 'Wszystkie wersje na GitHubie', need: 'Potrzebujesz', needs: '<li>Minecraft: Java Edition</li><li>Fabric Loader i Fabric API</li><li>Klucz aktywacyjny z ticketa na Discordzie</li>', works: 'Działa z',
+  i3: '<h3>Uruchom ICE Client.exe</h3><p>Raz wpisz klucz aktywacyjny. Dostaniesz go na <a href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">naszym Discordzie</a>: zweryfikuj się i otwórz ticket Activation key.</p>',
+  i4: '<h3>Wybierz wersję i naciśnij Play</h3><p>Launcher sam zainstaluje Fabric Loader, Fabric API i ICE dla tej wersji.</p>',
+  i5: '<h3>Wybierz profil ICE Client</h3><p>Otworzy się launcher Minecrafta. Wybierz profil ICE Client ze swoją wersją. W grze naciśnij G, żeby otworzyć menu ICE.</p>',
+  rel: 'Wszystkie wersje na GitHubie', need: 'Potrzebujesz', needs: '<li>Minecraft: Java Edition</li><li>Internet przy pierwszym Play (pobiera Fabric)</li><li>Klucz aktywacyjny z ticketa na Discordzie</li>', works: 'Działa z',
   q0: 'Pytania',
   q1: 'Windows pisze, że ochronił mój komputer. Dlaczego?', a1: 'Aplikacja nie ma jeszcze podpisu cyfrowego, więc Windows jej nie zna. Jeśli plik pochodzi z tej strony, kliknij Więcej informacji, a potem Uruchom mimo to. Możesz też porównać plik z tą sumą SHA-256:',
   copy: 'Kopiuj',
@@ -50,7 +50,7 @@ const UI = {
       ['Profiles', 'Save your setup, switch between setups, or load a config from a friend.']],
     caps: { 'menu': 'Press G in the game. Search for a module or click its card to turn it on.', 'appearance': 'Themes, glass, blur and animation speed are all adjustable.', 'title-screen': 'The winter title screen has a day, dusk and night version, and your own character stands in it.' },
     where: ['On every supported version.', 'On 1.21.4.', 'On 1.21.4, unlocked with a reward code.'],
-    started: '<strong>Your download is starting</strong>Next: extract the ZIP and get Fabric. <a href="#install">See the steps</a>', copied: 'Copied', motion: ['Turn animations on', 'Turn animations off'],
+    started: '<strong>Your download is starting</strong>Next: extract the ZIP and run ICE Client.exe. <a href="#install">See the steps</a>', copied: 'Copied', motion: ['Turn animations on', 'Turn animations off'],
     quiet: '<strong>Animations are off</strong>Your system asks pages to stay still. <button id="motionon">Turn them on here</button>'
   },
   pl: {
@@ -66,7 +66,7 @@ const UI = {
       ['Profile', 'Zapisz ustawienia, przełączaj się między zestawami albo wczytaj konfigurację od znajomego.']],
     caps: { 'menu': 'W grze naciśnij G. Wyszukaj moduł albo kliknij jego kartę, żeby go włączyć.', 'appearance': 'Zmienisz tu motyw, przezroczystość, rozmycie i szybkość animacji.', 'title-screen': 'Zimowy ekran tytułowy ma wersję dzienną, o zmierzchu i nocną, a stoi na nim Twoja postać.' },
     where: ['Na każdej obsługiwanej wersji.', 'Na 1.21.4.', 'Na 1.21.4, odblokowywany kodem z nagrodą.'],
-    started: '<strong>Pobieranie się zaczyna</strong>Teraz wypakuj ZIP i zainstaluj Fabric. <a href="#install">Zobacz kroki</a>', copied: 'Skopiowano', motion: ['Włącz animacje', 'Wyłącz animacje'],
+    started: '<strong>Pobieranie się zaczyna</strong>Teraz wypakuj ZIP i uruchom ICE Client.exe. <a href="#install">Zobacz kroki</a>', copied: 'Skopiowano', motion: ['Włącz animacje', 'Wyłącz animacje'],
     quiet: '<strong>Animacje są wyłączone</strong>Twój system prosi strony, żeby się nie ruszały. <button id="motionon">Włącz je tutaj</button>'
   }
 };
