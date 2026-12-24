@@ -37,7 +37,7 @@ v8: 'Fałszywe konta i osoby, które wyjdą z serwera, się nie liczą. Przed wy
   q2: 'Czy to jest za darmo?', a2: 'Pobieranie jest darmowe. Potrzebujesz jeszcze klucza aktywacyjnego. Dostaniesz go, gdy otworzysz ticket Activation key na Discordzie.',
   q3: 'Czy potrzebuję Javy?', a3: 'Nie musisz jej instalować. Launcher ma własną, a grę obsłuży ta z launchera Minecrafta.',
   q4: 'Czy loguję się tu do Minecrafta?', a4: 'Logujesz się jak zwykle w oficjalnym launcherze Minecrafta. ICE nigdy nie poprosi o Twoje hasło.',
-  q5: 'Czy mogę grać z nim na serwerach?', a5: 'Każdy serwer ma własne zasady dotyczące modów, więc najpierw je przeczytaj. Niektóre moduły mogą je łamać i przy kilku z nich klient Cię ostrzeże. Inne działają tylko w Twoich własnych światach.',
+  q5: 'Czy mogę grać z nim na serwerach?', a5: 'Każdy serwer ma własne zasady dotyczące modów, więc najpierw je przeczytaj. Zostaw w launcherze tryb Legit, a moduły, których serwery zwykle zabraniają, będą ukryte i wyłączone. Tryb Cheat pokazuje wszystkie, ale za ich używanie serwer może Cię zbanować. Automaty do walki działają tylko w Twoich własnych światach.',
   q6: 'Ile FPS zyskam?', a6: 'To zależy od komputera. FPS Boost zmniejsza zasięg widzenia, cząsteczki i inne ustawienia obrazu na czterech poziomach, a po wyłączeniu przywraca poprzednie.',
   q7: 'Jak go usunąć?', a7: 'Użyj przycisku Uninstall w zakładce License w launcherze. Przed usunięciem pokaże listę plików. Potem usuń folder ICE Client.',
   e1: 'Stay frosty.', join: 'Wejdź na Discorda', tw: 'Oglądaj na Twitchu', by: 'ICE Client, autor: ICE_MATTEO',
@@ -48,7 +48,7 @@ const UI = {
     features: [
       ['A HUD you arrange', 'FPS, coordinates, ping, armor, potion effects, CPS and more. Drag each one where you like.'],
       ['FPS Boost', 'Four levels, from Balanced to Potato. Your old video settings come back when you turn it off.'],
-      ['Zoom and freelook', 'Hold C to zoom in. Hold Left Alt to look around without turning your character.'],
+      ['Zoom and freelook', 'Hold C to zoom in. In Cheat mode, hold Left Alt to look around without turning your character.'],
       ['Waypoints', 'Press B to save where you stand. The name and distance float above the spot.'],
       ['ICE Shaders and skies', 'Sunlight, waving leaves, water, fog and Aura Sky. You can even use your own picture as the sky.'],
       ['Spotify player', 'A mini player on your screen that moves to the beat. Open chat to click it.'],
@@ -65,7 +65,7 @@ const UI = {
     features: [
       ['HUD po Twojemu', 'FPS, koordynaty, ping, zbroja, efekty mikstur, CPS i więcej. Każdy element przeciągniesz, gdzie chcesz.'],
       ['FPS Boost', 'Cztery poziomy, od Balanced do Potato. Po wyłączeniu wracają Twoje poprzednie ustawienia obrazu.'],
-      ['Zoom i freelook', 'Przytrzymaj C, żeby przybliżyć. Przytrzymaj lewy Alt, żeby się rozejrzeć bez obracania postaci.'],
+      ['Zoom i freelook', 'Przytrzymaj C, żeby przybliżyć. W trybie Cheat przytrzymaj lewy Alt, żeby się rozejrzeć bez obracania postaci.'],
       ['Waypointy', 'Naciśnij B, żeby zapisać miejsce, w którym stoisz. Nad nim zobaczysz nazwę i odległość.'],
       ['ICE Shaders i niebo', 'Światło słońca, falujące liście, woda, mgła i Aura Sky. Jako niebo ustawisz nawet własny obrazek.'],
       ['Odtwarzacz Spotify', 'Mały odtwarzacz na ekranie, który rusza się w rytm muzyki. Otwórz czat, żeby w niego kliknąć.'],
