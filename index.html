@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ICE Client – Minecraft client for 1.21</title>
-<meta name="description" content="ICE Client is a free Minecraft launcher and Fabric client for 1.21.2 to 1.21.11. HUD, zoom, waypoints, themes and a winter title screen.">
+<title>ICE Client – Minecraft client for 1.21 and 1.8.9</title>
+<meta name="description" content="ICE Client is a free Minecraft launcher and Fabric client for 1.21.2 to 1.21.11 and 1.8.9. HUD, skies, sword animations, capes, waypoints and themes.">
 <meta name="theme-color" content="#05070c">
 <meta property="og:title" content="ICE Client">
-<meta property="og:description" content="A free Minecraft launcher and Fabric client for 1.21.2 to 1.21.11.">
+<meta property="og:description" content="A free Minecraft launcher and Fabric client for 1.21.2 to 1.21.11 and 1.8.9.">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -22,31 +22,33 @@
     <a href="#features" data-t="n1">Features</a>
     <a href="#look" data-t="n2">Screenshots</a>
     <a href="#themes" data-t="n3">Themes</a>
+    <a href="#bedwars">1.8.9</a>
+    <a href="#invites" data-t="n5">Rewards</a>
     <a href="#install" data-t="n4">Install</a>
     <a href="#faq">FAQ</a>
   </nav>
   <button class="ghost small lang" id="lang" aria-label="Zmień język na polski">PL</button>
   <a class="ghost small discord" href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">Discord</a>
-  <a class="btn small" data-download data-t="dl" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.3/ICE.Client.Windows.zip">Download</a>
+  <a class="btn small" data-download data-t="dl" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.4/ICE.Client.Windows.zip">Download</a>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
   <span class="progress" id="progress"></span>
 </header>
 
 <main id="main">
 <section class="hero" id="top">
-  <a class="pill" href="#only1214" data-t="pill"><b>New</b> Emotes and achievements on 1.21.4 →</a>
+  <a class="pill" href="#bedwars" data-t="pill"><b>New</b> Minecraft 1.8.9, made for BedWars →</a>
   <h1>
     <svg viewBox="78 130 403 150" role="img" aria-label="ICE"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" style="stop-color:var(--a)"/></linearGradient></defs>
     <path fill="url(#g)" d="M78 130h44v150H78zM190 130h112v35h-93l-8 6v68l8 7h93v34H190l-34-26v-99zM334 130h147v35H380v23h83v35h-83v23h101v34H334z"/></svg>
     <span>Minecraft Client</span></h1>
   <p class="lead" data-t="lead">Its own launcher, a HUD you arrange yourself and a look you choose.</p>
   <div class="cta">
-    <a class="btn" data-download href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.3/ICE.Client.Windows.zip">
+    <a class="btn" data-download href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.4/ICE.Client.Windows.zip">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.400v7.100H3zM11.700 4.200 21 3v8.500h-9.300zM3 12.700h7.500v7L3 18.600zM11.700 12.700H21V21l-9.300-1.200z"/></svg>
       <span data-t="dlw">Download for Windows</span></a>
     <a class="ghost" href="#features" data-t="explore">Explore features</a>
   </div>
-  <p class="fine" data-t="fine">Minecraft 1.21.2 – 1.21.11 · Free download · Java included</p>
+  <p class="fine" data-t="fine">Minecraft 1.21.2 – 1.21.11 and 1.8.9 · Free download · Java included</p>
   <div class="stage" id="stage"><img src="img/launcher.png" width="1400" height="886" alt="The ICE launcher with a player in a navy ICE hoodie and a big Play button"></div>
 </section>
 
@@ -79,18 +81,49 @@
   </div>
 </section>
 
+<section class="band" id="bedwars">
+  <div class="head"><h2 data-t="b1">Minecraft 1.8.9.<br><em>Made for BedWars.</em></h2>
+  <p data-t="b2">A small, fast client with only what you need for PvP. It lives in its own folder, so it never mixes with your newer version.</p></div>
+  <div class="tabs" id="skies" role="group" aria-label="Skies">
+    <button data-s="aura" aria-pressed="true">Aura</button><button data-s="galaxy" aria-pressed="false" data-t="k2">Galaxy</button><button data-s="sunset" aria-pressed="false" data-t="k3">Sunset</button><button data-s="north" aria-pressed="false" data-t="k4">Northern lights</button><button data-s="dream" aria-pressed="false" data-t="k5">Dream</button>
+  </div>
+  <div class="frame lit"><img id="skyshot" src="img/bw-aura.jpg" width="1280" height="720" alt="Minecraft 1.8.9 with ICE Client: keystrokes, BedWars items, armor and a scoreboard" loading="lazy"></div>
+  <ul class="facts four">
+    <li data-t="b3"><strong>19 sword animations</strong>with 1.7 block-hitting, size and position</li>
+    <li data-t="b4"><strong>TNT timer</strong>seconds left over every lit TNT you can see</li>
+    <li data-t="b5"><strong>Block counter</strong>and your iron, gold, diamonds and emeralds</li>
+    <li data-t="b6"><strong>7 skies, 16 capes</strong>hit effects, hit sounds and your own crosshair</li>
+  </ul>
+</section>
+
 <section class="band" id="only1214">
-  <div class="head"><h2 data-t="o1">More to play with<br><em>on 1.21.4.</em></h2>
-  <p data-t="o2">1.21.4 is the main version, so new things land there first.</p></div>
+  <div class="head"><h2 data-t="o1">Make your player<br><em>look like you.</em></h2>
+  <p data-t="o2">23 capes, wings, halos and auras on every 1.21 version. Only you see them.</p></div>
+  <div class="capes" id="capes" role="group" aria-label="Capes"></div>
+  <p class="cap" id="capname" aria-live="polite"></p>
   <div class="duo">
     <figure class="lit"><img src="img/emotes.jpg" width="1080" height="720" loading="lazy" alt="Emote wheel with eight emotes around a player doing a dab"><figcaption data-t="o3"><h3>Eight emotes on one key</h3>Hold V, point, let go. Wave, dance, dab, clap, sit and three more.</figcaption></figure>
-    <figure class="lit"><img src="img/cape.jpg" width="900" height="600" loading="lazy" alt="Player from behind with an ICE cape and wings of light"><figcaption data-t="o4"><h3>Capes and cosmetics</h3>An ICE cape, a halo, wings of light and sparkles. They work on every version, and only you see them.</figcaption></figure>
+    <figure class="lit"><img src="img/wings.jpg" width="1200" height="800" loading="lazy" alt="Dragon, butterfly, crystal and phoenix wings on a player"><figcaption data-t="o4"><h3>Five kinds of wings</h3>Angel, dragon, butterfly, crystal and phoenix, with five halos and six auras to go with them.</figcaption></figure>
   </div>
   <ul class="facts">
     <li data-t="o5"><strong>14 achievements</strong>with badges to collect while you play</li>
     <li data-t="o6"><strong>Session card</strong>with playtime, kills and best combo, saved as an image</li>
-    <li data-t="o7"><strong>Reward codes</strong>that unlock the Gold and Prism looks</li>
+    <li data-t="o7"><strong>Reward codes</strong>that unlock the Gold, Prism and Crew looks</li>
   </ul>
+</section>
+
+<section class="band" id="invites">
+  <div class="head"><h2 data-t="v1">Invite friends.<br><em>Get rewards.</em></h2>
+  <p data-t="v2"><b>Starting soon.</b> Every friend who joins our Discord from your link will count. The bot will keep score and give you the rank by itself.</p></div>
+  <ol class="ladder">
+    <li class="lit"><b>5</b><div><h3>Inviter</h3><p data-t="v3">GIFs in chat</p></div></li>
+    <li class="lit"><b>10</b><div><h3>Super Inviter</h3><p data-t="v4">Code for the Crew capes, badge and crystal wings</p></div></li>
+    <li class="lit"><b>15</b><div><h3>Pro Inviter</h3><p data-t="v5">Your own role with any name and color, and a code for the Gold set</p></div></li>
+    <li class="lit"><b>25</b><div><h3>Elite Inviter</h3><p data-t="v6">Discord Nitro Basic for a month</p></div></li>
+    <li class="lit"><b>50</b><div><h3>ICE Legend</h3><p data-t="v7">Minecraft Premium and a code for the Prism set</p></div></li>
+  </ol>
+  <p class="cap" data-t="v8">Fake accounts and friends who leave don't count. We check the invites before we give out Nitro and Minecraft.</p>
+  <div class="cta"><a class="btn" href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener" data-t="join">Join the Discord</a></div>
 </section>
 
 <section class="band" id="skin">
@@ -110,14 +143,14 @@
         <li data-t="i2"><h3>Download and extract</h3><p>Right-click <code>ICE.Client.Windows.zip</code> and choose Extract All.</p></li>
         <li data-t="i3"><h3>Run ICE Client.exe</h3><p>Enter your activation key once. To get one, join <a href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener">our Discord</a>, verify and open an Activation key ticket.</p></li>
         <li data-t="i4"><h3>Pick a version and press Play</h3><p>The launcher installs Fabric Loader, Fabric API and ICE for that version.</p></li>
-        <li data-t="i5"><h3>Choose the ICE Client profile</h3><p>The Minecraft launcher opens. Pick the profile called ICE Client with your version. In the game, press G to open the ICE menu.</p></li>
+        <li data-t="i5"><h3>The game starts</h3><p>The Minecraft launcher opens and starts the game by itself. If it waits, pick the profile called ICE Client with your version and press Play. In the game, press G to open the ICE menu (Right Shift on 1.8.9).</p></li>
       </ol>
     </div>
     <aside class="card lit" id="download">
       <img src="img/icon.png" alt="" width="72" height="72">
-      <h3>ICE Client 5.3</h3>
-      <p>Windows, 152 MB</p>
-      <a class="btn" data-download data-t="dlw" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.3/ICE.Client.Windows.zip">Download for Windows</a>
+      <h3>ICE Client 5.4</h3>
+      <p>Windows, 164 MB</p>
+      <a class="btn" data-download data-t="dlw" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.4/ICE.Client.Windows.zip">Download for Windows</a>
       <a class="ghost" href="https://github.com/dropmc94-spec/ICE-Client/releases/latest" target="_blank" rel="noopener" data-t="rel">All releases on GitHub</a>
       <h4 data-t="need">You need</h4>
       <ul data-t="needs"><li>Minecraft: Java Edition</li><li>Internet for the first Play (it gets Fabric)</li><li>An activation key from a Discord ticket</li></ul>
@@ -131,7 +164,7 @@
   <div class="head"><h2 data-t="q0">Questions</h2></div>
   <div class="faq">
     <details open><summary data-t="q1">Windows says it protected my PC. Why?</summary><p data-t="a1">The app isn't code-signed yet, so Windows doesn't know it. If you downloaded it from this page, click More info, then Run anyway. You can also compare the file with this SHA-256:</p>
-      <div class="sha"><code id="hash">53fa5cc267b3fc3ad9ca9d7ded11e104af1b81a3f84eb13d1b16a12b7285571a</code><button class="ghost small" id="copy" data-t="copy">Copy</button></div></details>
+      <div class="sha"><code id="hash">f51f8e3221102091c0ec273703ca5b5fb78877709f2d971b584746273a9800e2</code><button class="ghost small" id="copy" data-t="copy">Copy</button></div></details>
     <details><summary data-t="q2">Is it free?</summary><p data-t="a2">The download is free. You also need an activation key. To get it, open an Activation key ticket on Discord.</p></details>
     <details><summary data-t="q3">Do I need Java?</summary><p data-t="a3">No separate install. The launcher brings its own, and the Minecraft launcher brings one for the game.</p></details>
     <details><summary data-t="q4">Do I sign in to Minecraft here?</summary><p data-t="a4">You sign in through the official Minecraft launcher, as usual. ICE will never ask for your password.</p></details>
@@ -143,7 +176,7 @@
 
 <section class="end">
   <h2 data-t="e1">Stay frosty.</h2>
-  <div class="cta"><a class="btn" data-download data-t="dlw" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.3/ICE.Client.Windows.zip">Download for Windows</a>
+  <div class="cta"><a class="btn" data-download data-t="dlw" href="https://github.com/dropmc94-spec/ICE-Client/releases/download/v5.4/ICE.Client.Windows.zip">Download for Windows</a>
   <a class="ghost" href="https://discord.gg/UjmqXGESpC" target="_blank" rel="noopener" data-t="join">Join the Discord</a>
   <a class="ghost" href="https://www.twitch.tv/ice_client" target="_blank" rel="noopener" data-t="tw">Watch on Twitch</a></div>
 </section>

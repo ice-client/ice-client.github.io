@@ -18,7 +18,15 @@ const icons = [
   '<path d="m12 3 2.500 6.500L21 12l-6.500 2.500L12 21l-2.500-6.500L3 12l6.500-2.500z"/>', '<circle cx="12" cy="12" r="8"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/>',
   '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'];
 $('grid').innerHTML = icons.map((i, n) => `<article class="lit" style="--n:${n % 3}"><svg viewBox="0 0 24 24" aria-hidden="true">${i}</svg><h3></h3><p></p></article>`).join('');
-$('vers').innerHTML = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(v => `<span>1.21.${v}</span>`).join('');
+$('vers').innerHTML = ['1.8.9', ...[2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(v => `1.21.${v}`)].map(v => `<span>${v}</span>`).join('');
+
+// ---- capes: one picture with all of them side by side, in this order
+const capes = [['Ice'], ['Aurora'], ['Midnight'], ['Frost'], ['Crimson'], ['Void'], ['Galaxy'], ['Sakura'], ['Ocean'], ['Emerald'], ['Storm'], ['Sunset'], ['Alpine'], ['Cyber'], ['Dragon'], ['Festive'],
+  ['Crew', 'crew'], ['Blizzard', 'crew'], ['Gold', 'gold'], ['Phoenix', 'gold'], ['Prism', 'prism'], ['Nebula', 'prism'], ['Founder', 'founder']];
+$('capes').innerHTML = capes.map(([n, by], i) => `<button data-i="${i}" aria-label="${n}" style="--i:${i}"${by ? ' class="won"' : ''}></button>`).join('');
+let cape = 0;
+function setCape(i) { cape = i; const [n, by] = capes[i]; $('capname').textContent = `${n}: ${by ? UI[lang].by[by] : UI[lang].free}`; for (const el of $('capes').children) el.setAttribute('aria-pressed', el.dataset.i == i); }
+for (const kind of ['click', 'pointerover']) $('capes').addEventListener(kind, e => { const el = e.target.closest('button'); if (el) setCape(+el.dataset.i); });
 
 // ---- themes: the same values as Theme.java
 const themes = [
@@ -48,6 +56,14 @@ function setShot(s) {
 }
 $('tabs').onclick = e => { const el = e.target.closest('button'); if (el) setShot(el.dataset.s); };
 
+// ---- the skies of 1.8.9
+$('skies').onclick = e => {
+  const el = e.target.closest('button'); if (!el) return;
+  const im = $('skyshot'); im.src = `img/bw-${el.dataset.s}.jpg`;
+  if (!calm) im.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 450, easing: 'ease-out' });
+  for (const o of $('skies').children) o.setAttribute('aria-pressed', o === el);
+};
+
 // ---- English / Polish
 const texts = all('[data-t]'), en = new Map(texts.map(el => [el, el.innerHTML]));
 function setLang(l) {
@@ -58,7 +74,7 @@ function setLang(l) {
   $('lang').setAttribute('aria-label', l === 'pl' ? 'Switch to English' : 'Zmień język na polski');
   $('up').setAttribute('aria-label', l === 'pl' ? 'Na górę' : 'Back to top');
   $('motion').textContent = UI[l].motion[calm ? 0 : 1];
-  setTheme(theme); setShot(shot);
+  setTheme(theme); setShot(shot); setCape(cape);
 }
 $('lang').onclick = () => { setLang(lang === 'pl' ? 'en' : 'pl'); store.set('ice-lang', lang); };
 setLang(store.get('ice-lang') || (navigator.language.startsWith('pl') ? 'pl' : 'en'));
@@ -94,7 +110,7 @@ addEventListener('scroll', onScroll, { passive: true }); onScroll();
 // ---- fade in while scrolling
 if (!calm) {
   const show = new IntersectionObserver(list => { for (const e of list) if (e.isIntersecting) { e.target.classList.add('in'); show.unobserve(e.target); } }, { rootMargin: '0px 0px -7% 0px' });
-  for (const el of all('.head,.grid article,.tabs,.frame,.split>*,.duo figure,.facts li,.steps li,details,.end>*')) { el.classList.add('rise'); show.observe(el); }
+  for (const el of all('.head,.grid article,.tabs,.frame,.split>*,.duo figure,.facts li,.ladder li,.capes,.steps li,details,.end>*')) { el.classList.add('rise'); show.observe(el); }
 }
 
 // ---- white light that follows the cursor
