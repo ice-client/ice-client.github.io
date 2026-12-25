@@ -90,7 +90,7 @@ figcaption{position:relative;background:var(--panel);padding:24px 28px 28px;colo
 .facts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px;color:var(--dim)}
 .facts.four{grid-template-columns:repeat(4,1fr)}
 .capes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.capes button{width:84px;height:134px;border:0;border-radius:9px;padding:0;cursor:pointer;background:url(img/capes.jpg) calc(var(--i)*-84px) 0/1932px 134px;outline:1px solid #ffffff1f;outline-offset:-1px;transition:transform .25s,box-shadow .25s;position:relative}
+.capes button{width:84px;height:134px;border:0;border-radius:9px;padding:0;cursor:pointer;background:url(img/capes.jpg) calc(var(--i)*-84px) 0/2940px 134px;outline:1px solid #ffffff1f;outline-offset:-1px;transition:transform .25s,box-shadow .25s;position:relative}
 .capes button:hover{transform:translateY(-6px) rotate(-1.500deg)}.capes button[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--a)}
 .capes .won::after{content:"★";position:absolute;right:5px;top:4px;width:22px;height:22px;border-radius:50%;background:#05070cd9;color:var(--a);font-size:13px;line-height:21px}
 #only1214 .duo{margin-top:36px}
@@ -140,7 +140,7 @@ footer nav{display:flex;gap:24px}footer nav a{color:var(--ink);padding:10px 0}fo
 @media(max-width:600px){
  html{scroll-padding-top:36px}h2{font-size:clamp(25px,7.400vw,34px)}
  .discord{display:none}.nav{gap:6px;padding-left:12px}.nav .btn{padding:0 14px}.brand{gap:8px}
- .grid,.facts,.facts.four{grid-template-columns:minmax(0,1fr)}.ladder li{gap:16px;padding-right:16px}.ladder b{width:60px}.capes button{width:63px;height:100px;background-size:1449px 100px;background-position-x:calc(var(--i)*-63px)}.grid article{padding:22px 22px 22px 86px;--n:0!important}.grid svg{position:absolute;left:22px;top:22px}
+ .grid,.facts,.facts.four{grid-template-columns:minmax(0,1fr)}.ladder li{gap:16px;padding-right:16px}.ladder b{width:60px}.capes button{width:63px;height:100px;background-size:2205px 100px;background-position-x:calc(var(--i)*-63px)}.grid article{padding:22px 22px 22px 86px;--n:0!important}.grid svg{position:absolute;left:22px;top:22px}
  .swatches{grid-template-columns:repeat(3,minmax(0,1fr))}
  .hero{overflow:clip}.hero .cta>*{width:100%}
  .stage{width:150%;margin-left:-25%;transform:none}

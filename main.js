@@ -21,7 +21,7 @@ $('grid').innerHTML = icons.map((i, n) => `<article class="lit" style="--n:${n %
 $('vers').innerHTML = ['1.8.9', ...[2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(v => `1.21.${v}`)].map(v => `<span>${v}</span>`).join('');
 
 // ---- capes: one picture with all of them side by side, in this order
-const capes = [['Ice'], ['Aurora'], ['Midnight'], ['Frost'], ['Crimson'], ['Void'], ['Galaxy'], ['Sakura'], ['Ocean'], ['Emerald'], ['Storm'], ['Sunset'], ['Alpine'], ['Cyber'], ['Dragon'], ['Festive'],
+const capes = [['Ice'], ['Aurora'], ['Midnight'], ['Frost'], ['Crimson'], ['Void'], ['Galaxy'], ['Sakura'], ['Ocean'], ['Emerald'], ['Storm'], ['Sunset'], ['Alpine'], ['Cyber'], ['Dragon'], ['Festive'], ['Glacier'], ['Frostfire'], ['Cabin'], ['Penguin'], ['Snow Globe'], ['Polar'], ['Magma'], ['Volcano'], ['Koi'], ['Lanterns'], ['Mount Fuji'], ['Kitsune'],
   ['Crew', 'crew'], ['Blizzard', 'crew'], ['Gold', 'gold'], ['Phoenix', 'gold'], ['Prism', 'prism'], ['Nebula', 'prism'], ['Founder', 'founder']];
 $('capes').innerHTML = capes.map(([n, by], i) => `<button data-i="${i}" aria-label="${n}" style="--i:${i}"${by ? ' class="won"' : ''}></button>`).join('');
 let cape = 0;
